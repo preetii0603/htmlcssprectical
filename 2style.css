@@ -1,0 +1,181 @@
+/*universal selectot*/
+
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+} 
+
+/* ELEMENT SELECTOR*/
+
+p{
+    color: blue;
+    font-style: oblique;
+    text-align: center;
+    font-size: medium;
+    font-weight: 600;
+    border: 2px dashed black;
+}
+
+ol{
+    margin: 15px 10px 30px 10px;
+    padding: 30px;
+    color: palevioletred; 
+    background-color: blue;
+    border: 10px solid black;
+    width: 100px;
+    font-size: medium;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 700;
+    box-shadow: 10px 10px 10px black;
+    animation: berry 1s cubic-bezier(0.755, 0.05, 0.855, 0.06) infinite;
+}
+
+@keyframes berry{
+    0% {
+                transform: translateX(0);
+                background-color: beige;
+            }
+            50% {
+                transform: translateX(200px);
+                background-color: aquamarine;
+            }
+            100% {
+                transform: translateX(0);
+                background-color: rgb(158, 192, 227);
+            }
+}
+
+ul{
+    margin: 15px 10px 30px 10px;
+    padding: 30px;
+    color: rgb(217, 26, 90); 
+    background-color: blue;
+    border: 10px solid black;
+    width: 100px;
+    font-size: medium;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 700;
+    box-shadow: 10px 10px 10px black;
+    animation: perry 1s forwards infinite;
+}
+
+@keyframes perry{
+     from {
+    transform: translateX(0);
+    background-color: lightblue;
+  }
+  to {
+    transform: translateX(200px);
+    background-color: rgb(206, 110, 151);
+  }
+}
+
+/* id selector*/
+
+#game{
+    color: blue;
+    font-style: oblique;
+    text-align: center;
+}
+
+/*group selector*/
+
+h1,h3,h5{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 800;
+    text-transform: capitalize;
+    text-align: center;
+    text-decoration: wavy;
+    background-color: #ac2323;
+    border: 20px solid;
+    margin: 0px 0px 20px 0px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+
+}
+
+
+/*class selector*/
+
+.tree{
+    position: relative;
+    width: 10%;
+}
+
+.pree{
+    margin: 150px 150px 200px 225px; 
+    animation: preey 1s ease-in-out;
+}
+
+
+.prey{
+    margin: 150px 150px 200px 380px; 
+    padding: 40px;
+    color: rgba(155, 7, 7, 0.555); 
+    background-color: rgb(71, 162, 6);
+    border: 10px solid rgba(21, 41, 172, 0.695);
+    width: 200px;
+    font-size: medium;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 700;
+    box-shadow: 10px 10px 10px rgb(21, 112, 198);
+    animation: cheery 1s ease-in-out infinite;
+}
+
+@keyframes cheery {
+    100%{
+        rotate: calc(360deg);
+    } 
+}
+
+@keyframes preey {
+    100%{
+        rotate: calc(360deg);
+    }
+}
+
+.grey{
+    color: rgb(55, 8, 17);
+    font-weight: bold;
+    font-style: italic;
+}
+
+.frey{
+    color: rgb(13, 34, 84);
+    font-weight: 500 ;
+    font-style: oblique;
+}
+
+.lrey{
+     color: rgb(12, 200, 37);
+    font-weight: 500 ;
+    font-style: initial;
+}
+
+.tea{
+    border: 5px solid black;
+    width: 400px;
+    margin: 60px 0px 0px 550px;
+    padding: 10px;
+    color: orangered;
+    background-color: rgb(75, 19, 19);
+    font-size: 20px;
+    font-weight: 700;
+    font-family: cursive;
+    box-shadow: 8px 8px 10px black;
+    background-color: #ac2323;
+}
+
+.tea label{
+    background-color: #ac2323;
+}
+
+.button{
+    background: transparent;
+    margin-left: 35%;
+    height: 30px;
+    width: 100px;
+     color: red;
+    font-size: 15px;
+}
+

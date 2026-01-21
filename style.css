@@ -1,0 +1,94 @@
+/* universal selector  */
+
+*{
+   
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+}
+
+/* Element Selector  */
+
+h1{
+    color: rebeccapurple;
+    font-size: 50px;
+    text-align: center;
+}
+
+/* ID Selector  */
+
+#khuchbhi{
+    color: rebeccapurple;
+    font-size: 50px;
+    text-align: center;
+}
+
+/* Group Selector  */
+
+h2,h4,h5,h6{
+    color: rebeccapurple;
+    font-size: 50px;
+    text-align: center;
+}
+
+/* Class Selector  */
+
+.pera{
+    border: 2px solid black;
+    width: 300px;
+    margin: 40px 0px 0px 600px;
+    padding: 10px;
+    color: aqua;
+    background-color: brown;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: cursive;
+    text-decoration: underline;
+    box-shadow: 8px 8px 10px black;
+    animation: batava 1s ease-in-out infinite;
+   
+}
+
+@keyframes batava {
+    100%{
+        rotate: calc(360deg);
+    }
+}
+
+.form{
+    border: 2px solid black;
+    width: 400px;
+    margin: 40px 0px 0px 600px;
+    padding: 10px;
+    color: orangered;
+    background-color: brown;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: cursive;
+    box-shadow: 8px 8px 10px black;
+    background-image: url(c9db3cea62133b6a6bb70597326b4a34-388-dubai-img-worlds-of-adventure-tickets-01.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.form input{
+    background: transparent;
+    outline: none;
+}
+
+
+.form input::placeholder{
+    color: black;
+    font-size: 15px;
+}
+
+.button{
+    background: transparent;
+    margin-left: 35%;
+    height: 30px;
+    width: 100px;
+     color: red;
+    font-size: 15px;
+}
+

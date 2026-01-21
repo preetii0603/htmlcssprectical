@@ -1,0 +1,165 @@
+.a{
+    border: 1px solid rgb(16, 16, 16);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.b{
+    border: 1px solid rgb(3, 3, 3);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.c{
+    border: 1px solid rgb(6, 6, 6);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.d{
+    border: 1px solid rgb(4, 4, 4);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.e{
+    border: 1px solid rgb(7, 7, 7);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.f{
+    border: 1px solid rgb(7, 7, 7);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.g{
+    border: 1px solid rgb(8, 8, 8);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.h{
+    border: 1px solid rgb(8, 8, 8);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.i{
+    border: 1px solid rgb(8, 8, 8);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.j{
+    border: 1px solid rgb(8, 8, 8);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.k{
+    border: 1px solid rgb(8, 8, 8);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.l{
+    border: 1px solid rgb(8, 8, 8);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.m{
+    border: 1px solid rgb(8, 8, 8);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.n{
+    border: 1px solid rgb(8, 8, 8);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.o{
+    border: 1px solid rgb(8, 8, 8);
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.row1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.row2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 250px;
+}
+
+.row3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.row4{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.row5{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.main{
+    border: 2px solid black;
+    height: 670px;
+    width: 1300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: rgb(9, 8, 9);
+}
+
+.main1{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgb(50, 99, 148);
+    height: 732px;
+    align-items: center;
+}
+
+body{
+    margin: 0;
+    padding: o;
+}
